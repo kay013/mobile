@@ -1,0 +1,24 @@
+{
+
+    "filmes": [
+        { "id": 1, "title": "O incrivel Hulk", 
+        "genero": "Ação", 
+        "thumb": "/uploads/images/filmes/oincrivelhulk.jpg"}
+      ],
+      "series": [
+        { "id": 2, 
+        "titulo": "Stranger Things", 
+        "genero": "Terror", 
+        "thumb": "/uploads/images/series/stranger.jpg",
+        "video": "/uploads/video/series/Stranger.mp4"}
+      ],
+      "animes": [
+        { "id": 3, "titulo": "One Piece",
+         "genero": "Ação", 
+         "thumb": "/uploads/images/animes/onepiece.jpg",
+         "video": "/uploads/video/animes/OnePiece.mp4"}
+      ]
+
+      
+
+}
