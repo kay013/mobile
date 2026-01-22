@@ -1,0 +1,21 @@
+[
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@cineplus.com",
+      "password": "123456",
+      "avatar": "/media/avatars/admin.png",
+      "role": "admin",
+      "createdAt": "2026-01-01T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Usuário Teste",
+      "email": "user@cineplus.com",
+      "password": "123456",
+      "avatar": "/media/avatars/user.png",
+      "role": "user",
+      "createdAt": "2026-01-02T14:30:00Z"
+    }
+  ]
+  
